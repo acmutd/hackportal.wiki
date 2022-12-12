@@ -7,3 +7,4 @@ Add your event to the list if you're using HackPortal for your event!
 * [HackSMU IV](https://hacksmu.org)
 * [HackUTD IX](https://ix.hackutd.co)
 * [sunhacks] (WIP)
+* [RowdyHacks 2023] (WIP)
