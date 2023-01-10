@@ -8,4 +8,4 @@ Add your event to the list if you're using HackPortal for your event!
 * [HackUTD IX](https://ix.hackutd.co)
 * [sunhacks] (WIP)
 * [RowdyHacks 2023] (WIP)
-* [HackWesTX 2023](WIP)
+* [HackWesTX 2023] (WIP)
