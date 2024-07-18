@@ -9,3 +9,4 @@ Add your event to the list if you're using HackPortal for your event!
 * [RowdyHacks 2023](https://rowdyhacks.org/)
 * [sunhacks] (WIP)
 * [HackWesTX 2023] (WIP)
+* [JagHacks 2024](WIP)
