@@ -10,3 +10,4 @@ Add your event to the list if you're using HackPortal for your event!
 * [sunhacks] (WIP)
 * [HackWesTX 2023] (WIP)
 * [JagHacks 2024](WIP)
+* [NovoHacks 2024] (WIP)
